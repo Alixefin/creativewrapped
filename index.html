@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Creative Wrapped 2025 | By Maxwell</title>
+    <meta name="description" content="Your year in creative work, wrapped. For Graphic Designers, Photographers, Content Writers, and Programmers.">
+    <meta name="author" content="Maxwell">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,700;0,800;0,900;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Loading Page -->
+    <section id="loading-page" class="page active">
+        <div class="loading-container">
+            <div class="decorative-arc top-left"></div>
+            <div class="decorative-dots top-right"></div>
+            <div class="logo-wrapper">
+                <img src="assets/logo.png" alt="Creative Wrapped" class="logo animate-logo">
+            </div>
+            <div class="loading-bar">
+                <div class="loading-progress"></div>
+            </div>
+            <p class="loading-text">Preparing your wrapped...</p>
+            <p class="author-credit">Designed by Maxwell</p>
+        </div>
+    </section>
+
+    <!-- Home Page -->
+    <section id="home-page" class="page">
+        <div class="home-container">
+            <div class="decorative-arc top-left"></div>
+            <div class="decorative-arc bottom-right"></div>
+            <div class="decorative-dots top-right"></div>
+            <div class="checkered-pattern bottom-left"></div>
+            
+            <div class="home-content">
+                <img src="assets/logo.png" alt="Creative Wrapped" class="logo">
+                <h1 class="home-title">My Creative<br>Wrapped.</h1>
+                <p class="home-year">2025</p>
+                <button id="get-wrapped-btn" class="cta-button">Get Your Wrapped</button>
+            </div>
+            <p class="author-credit">By Maxwell</p>
+        </div>
+    </section>
+
+    <!-- Profession Selection Page -->
+    <section id="profession-page" class="page">
+        <div class="profession-container">
+            <div class="decorative-lines top-left"></div>
+            <div class="decorative-spiral bottom-right"></div>
+            
+            <h2 class="section-title">What do you do?</h2>
+            <p class="section-subtitle">Select your creative field</p>
+            
+            <div class="profession-grid">
+                <button class="profession-card" data-profession="graphic-designer">
+                    <span class="profession-icon">🎨</span>
+                    <span class="profession-name">Graphic Designer</span>
+                </button>
+                <button class="profession-card" data-profession="photographer">
+                    <span class="profession-icon">📷</span>
+                    <span class="profession-name">Photographer</span>
+                </button>
+                <button class="profession-card" data-profession="content-writer">
+                    <span class="profession-icon">✍️</span>
+                    <span class="profession-name">Content Writer</span>
+                </button>
+                <button class="profession-card" data-profession="programmer">
+                    <span class="profession-icon">💻</span>
+                    <span class="profession-name">Programmer</span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Questions Page -->
+    <section id="questions-page" class="page">
+        <div class="questions-container">
+            <div class="decorative-dots top-right"></div>
+            <div class="progress-indicator">
+                <span id="current-question">1</span> / <span id="total-questions">8</span>
+            </div>
+            
+            <div id="question-content">
+                <!-- Question content will be dynamically inserted -->
+            </div>
+            
+            <div class="question-navigation">
+                <button id="prev-question" class="nav-button" disabled>← Back</button>
+                <button id="next-question" class="nav-button primary">Next →</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Results Page -->
+    <section id="results-page" class="page">
+        <div class="results-container">
+            <!-- Results slides will be dynamically inserted -->
+            <div id="results-slides"></div>
+            
+            <div class="results-navigation">
+                <button id="prev-slide" class="slide-nav">←</button>
+                <div class="slide-indicators" id="slide-indicators"></div>
+                <button id="next-slide" class="slide-nav">→</button>
+            </div>
+            
+            <button id="restart-btn" class="restart-button" style="display: none;">Start Over</button>
+        </div>
+    </section>
+
+    <script src="app.js"></script>
+</body>
+</html>
