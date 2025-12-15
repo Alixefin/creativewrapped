@@ -700,7 +700,7 @@ function generateResults() {
             <div class="decorative-spiral bottom-right"></div>
             <h2 class="slide-title">Your ${profession}<br>Real Age is</h2>
             <p class="slide-number red count-up">${stressAge}</p>
-            <p class="slide-subtitle">Even if your real age is ${baseAge}, you aged up because of clients back & forth & stress</p>
+            <p class="slide-subtitle">Client revisions & deadlines aged you up this year 🥲</p>
         </div>
     `);
 
